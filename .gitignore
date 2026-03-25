@@ -1,0 +1,14 @@
+.venv/
+
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Логи
+*.log
